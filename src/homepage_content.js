@@ -1,6 +1,5 @@
 // Anchor point to html doc:
 const content = document.getElementById("content");
-console.log(content);
 // Header:
 const headline = document.createElement("h1");
 headline.textContent = "Welcome to our restaurant!";
