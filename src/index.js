@@ -1,31 +1,20 @@
 import "./styles.css";
 
-const homeButton = document.getElementById("home");
-homeButton.addEventListener("click", () => {
-  // Clear existing content
-  const content = document.getElementById("content");
-  content.replaceChildren();
+// Anchor point to html doc:
+const content = document.getElementById("content");
 
-  // Load homepage content
-  import("./homepage_content.js");
-});
+// Header:
+const headline = document.createElement("h1");
+headline.textContent = "Welcome to our restaurant!";
+content.appendChild(headline);
 
-const menuButton = document.getElementById("menu");
-menuButton.addEventListener("click", () => {
-  // Clear existing content
-  const content = document.getElementById("content");
-  content.replaceChildren();
+// Image:
+const image = document.createElement("img");
+image.src = "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cmVzdGF1cmFudHxlbnwwfHwwfHx8&auto=format&fit=crop&w=800&q=60";
+image.alt = "Restaurant Image";
+content.appendChild(image);
 
-  // Load menu content
-  import("./menu_content.js");
-});
-
-const aboutButton = document.getElementById("about");
-aboutButton.addEventListener("click", () => {
-  // Clear existing content
-  const content = document.getElementById("content");
-  content.replaceChildren();
-
-  // Load about content
-  import("./about_content.js");
-});
+// Description:
+const description = document.createElement("p");
+description.textContent = "We offer a variety of delicious dishes made from the freshest ingredients. Come and enjoy a memorable dining experience with us!";
+content.appendChild(description);
